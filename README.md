@@ -16,7 +16,7 @@ Welcome to my GitHub profile! I am passionate about creating dynamic and respons
   [InFinClubConsulting](https://paulmoskow.github.io/InFinClubConsulting)  
 - **Single-Page Applications**: Created fast and interactive single-page applications:  
   [Portfolio](https://paulmoskow.github.io/portfolio)  
-  [Bikini](https://paulmoskow.github.io/bikini)  
+  [Image&Text Editor](https://paulmoskow.github.io/meme-editor)  
   [MeowFacts](https://paulmoskow.github.io/my-test)  
 - **Client Collaboration**: Planned, designed, and implemented project requirements in collaboration with clients.
 - **Design & Development**: Managed projects from initial concept in Figma to final deployment, covering all aspects of web development.
