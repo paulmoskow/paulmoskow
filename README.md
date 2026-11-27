@@ -42,6 +42,17 @@ A one-page business card website for a financial consulting servise, built for a
 
 ### Web applications
 
+#### [RadioPeck](https://paulmoskow.github.io/radiopeck): internet radio search
+A site for finding live radio stations among ~32,000 streams, installable as an app and backed by a Python data pipeline. Semantic search is the next milestone.
+
+* Search by name and country, playback of regular and HLS streams, lock-screen controls, "recently played" list
+* Installable on desktop, Android and iPhone (PWA)
+* Daily catalogue refresh with tag and language normalisation (Python, GitHub Actions)
+* Feedback form delivered to Telegram through a Cloudflare Worker with rate limiting and spam protection
+* Automated tests (Vitest, Testing Library) that run before every deploy
+
+**Stack:** React, TypeScript, Vite, Python, hls.js, Cloudflare Workers
+
 #### [Photo Text Editor](https://paulmoskow.github.io/meme-editor)
 A browser-based editor: add a photo and put text on it, export to JPG. Works on desktop and mobile, supports pasting from the clipboard, and runs entirely in the browser.
 
